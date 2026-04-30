@@ -1,0 +1,12 @@
+[
+  { "id": 1, "title": "Neon Lights",      "artist": "SynthWave",   "genre": "electronic",
+    "duration": 214, "file": "audio.mp3",   "cover": "/covers/image.png" },
+  { "id": 2, "title": "Blue Morning",     "artist": "Jazz Cats",   "genre": "jazz",
+    "duration": 189, "file": "audio.mp3",   "cover": "/covers/image.png" },
+  { "id": 3, "title": "Summer Vibes",     "artist": "PopStar",     "genre": "pop",
+    "duration": 203, "file": "audio.mp3", "cover": "/covers/image.png" },
+  { "id": 4, "title": "Dark Forest",      "artist": "MetalHead",   "genre": "metal",
+    "duration": 267, "file": "audio.mp3",   "cover": "/covers/image.png" },
+  { "id": 5, "title": "City Rain",        "artist": "Lo-Fi Dream", "genre": "lofi",
+    "duration": 178, "file": "audio.mp3",   "cover": "/covers/image.png" }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1776674723798,
+    "trackId": 1,
+    "userId": 1776672220290,
+    "username": "j0nathan550",
+    "rating": 5,
+    "comment": "Nice song",
+    "createdAt": "2026-04-20T08:45:23.798Z"
+  },
+  {
+    "id": 1776674728357,
+    "trackId": 1,
+    "userId": 1776672220290,
+    "username": "j0nathan550",
+    "rating": 3,
+    "comment": "Meh song",
+    "createdAt": "2026-04-20T08:45:28.357Z"
+  }
+]
